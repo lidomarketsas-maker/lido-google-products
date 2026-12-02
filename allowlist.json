@@ -1,5 +1,5 @@
 {
-  "verified_at": "2026-12-01T02:15:43Z",
+  "verified_at": "2026-12-02T02:15:32Z",
   "basis": "Fresh complete Shopify Admin read-only variant/profile export; ACTIVE and published on Online Store306819924348 and GoogleYouTube308696842620; actual native delivery profiles, IDs, SKUs and barcodes. Policy holds remain hard excluded by exclusions.json. Restricted to the separately reviewed existing European product/variant scope; new imports remain pending independent review.",
   "products": {
     "15932475146620": {
@@ -99077,7 +99077,7 @@
       "variants": {
         "57414409519484": {
           "sku": "8052533307882",
-          "barcode": "8052533307882",
+          "barcode": "8052533507882",
           "shipping_group": "grossisti"
         }
       }
@@ -99087,7 +99087,7 @@
       "variants": {
         "57414409552252": {
           "sku": "8052533307899",
-          "barcode": "8052533307899",
+          "barcode": "8052533507899",
           "shipping_group": "grossisti"
         }
       }
