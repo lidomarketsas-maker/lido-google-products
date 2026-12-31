@@ -1,5 +1,5 @@
 {
-  "verified_at": "2026-12-30T02:15:36Z",
+  "verified_at": "2026-12-31T02:15:32Z",
   "basis": "Fresh complete Shopify Admin read-only variant/profile export; ACTIVE and published on Online Store306819924348 and GoogleYouTube308696842620; actual native delivery profiles, IDs, SKUs and barcodes. Policy holds remain hard excluded by exclusions.json. Restricted to the separately reviewed existing European product/variant scope; new imports remain pending independent review.",
   "products": {
     "15932475146620": {
@@ -36746,8 +36746,8 @@
       "handle": "442166-lenzuolo-matrimoniale-245-260cm-180cm-442162",
       "variants": {
         "57163618189692": {
-          "sku": "8033683442162",
-          "barcode": "8033683442162",
+          "sku": "8033683442166",
+          "barcode": "8033683442166",
           "shipping_group": "grossisti"
         }
       }
